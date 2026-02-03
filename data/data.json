@@ -1,0 +1,15 @@
+{
+  "resumo": {
+    "totalVendas": 12500,
+    "usuariosAtivos": 342,
+    "crescimento": 8.5
+  },
+  "vendasMensais": [
+    { "mes": "Jan", "valor": 1200 },
+    { "mes": "Fev", "valor": 1500 },
+    { "mes": "Mar", "valor": 1800 },
+    { "mes": "Abr", "valor": 1700 },
+    { "mes": "Mai", "valor": 2100 },
+    { "mes": "Jun", "valor": 2200 }
+  ]
+}

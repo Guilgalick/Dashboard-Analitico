@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard de Indicadores</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h1>Dashboard de Indicadores</h1>
+  </header>
+
+  <main class="container">
+
+    <!-- Filtro -->
+<section class="filters">
+  <label for="monthFilter">Filtrar por mês:</label>
+  <select id="monthFilter">
+    <option value="all">Todos</option>
+    <option value="Jan">Janeiro</option>
+    <option value="Fev">Fevereiro</option>
+    <option value="Mar">Março</option>
+    <option value="Abr">Abril</option>
+    <option value="Mai">Maio</option>
+    <option value="Jun">Junho</option>
+  </select>
+</section>
+
+    <!-- Cards -->
+    <section class="cards">
+      <div class="card">
+        <h3>Vendas</h3>
+        <span id="totalVendas">--</span>
+      </div>
+
+      <div class="card">
+        <h3>Usuários Ativos</h3>
+        <span id="usuariosAtivos">--</span>
+      </div>
+
+      <div class="card">
+        <h3>Crescimento</h3>
+        <span id="crescimento">--%</span>
+      </div>
+    </section>
+
+    <!-- Gráfico -->
+    <section class="chart-area">
+      <canvas id="salesChart"></canvas>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/charts.js"></script>
+</body>
+</html>
